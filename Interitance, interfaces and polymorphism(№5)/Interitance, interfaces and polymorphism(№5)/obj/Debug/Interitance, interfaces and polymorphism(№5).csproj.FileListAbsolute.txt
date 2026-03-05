@@ -1,0 +1,8 @@
+C:\Users\user\source\repos\Interitance, interfaces and polymorphism(№5)\Interitance, interfaces and polymorphism(№5)\bin\Debug\Interitance, interfaces and polymorphism(№5).exe.config
+C:\Users\user\source\repos\Interitance, interfaces and polymorphism(№5)\Interitance, interfaces and polymorphism(№5)\bin\Debug\Interitance, interfaces and polymorphism(№5).exe
+C:\Users\user\source\repos\Interitance, interfaces and polymorphism(№5)\Interitance, interfaces and polymorphism(№5)\bin\Debug\Interitance, interfaces and polymorphism(№5).pdb
+C:\Users\user\source\repos\Interitance, interfaces and polymorphism(№5)\Interitance, interfaces and polymorphism(№5)\obj\Debug\Interitance, interfaces and polymorphism(№5).csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Interitance, interfaces and polymorphism(№5)\Interitance, interfaces and polymorphism(№5)\obj\Debug\Interitance, interfaces and polymorphism(№5).csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Interitance, interfaces and polymorphism(№5)\Interitance, interfaces and polymorphism(№5)\obj\Debug\Interitance, interfaces and polymorphism(№5).exe
+C:\Users\user\source\repos\Interitance, interfaces and polymorphism(№5)\Interitance, interfaces and polymorphism(№5)\obj\Debug\Interitance, interfaces and polymorphism(№5).pdb
+C:\Users\user\source\repos\Interitance, interfaces and polymorphism(№5)\Interitance, interfaces and polymorphism(№5)\obj\Debug\Interitance, interfaces and polymorphism(№5).exe.config
